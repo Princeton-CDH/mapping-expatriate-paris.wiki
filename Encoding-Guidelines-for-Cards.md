@@ -15,3 +15,15 @@ Quick summary of steps
     <resp>encoder</resp>
 </respStmt>
   ```
+
+  3. Update the &lt;profileDesc&gt; to include the cardholder:
+  ``` xml
+<profileDesc>
+      <textClass>          
+        <classCode scheme="http://vocab.getty.edu/aat/">300026802</classCode> <!-- library cards -->
+      </textClass>
+    	<particDesc>
+    		<person role="cardholder" ana="#alde.pa"><persName>Pauline Alderman</persName></person>
+    	</particDesc>
+    </profileDesc>
+  ```
