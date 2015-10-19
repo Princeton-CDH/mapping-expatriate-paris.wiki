@@ -12,3 +12,15 @@ To use a refid in a TEI element, use it as the value of the _ref_ attribute, pre
 ```xml
 This is <persName ref="#alde.pa">Pauline Alderman</persName>'s card.
 ```
+
+### Update the prosopography file
+Make sure the person is entered in personography.xml.  Open the file and verify that there is a &lt;person&gt; entry with _aaaa.bb_ for an xml:id, as in:
+```xml
+	<person xml:id="bake.th">
+	  <persName>
+	    <surname>Baker</surname>
+	    <forename>Thornton</forename>
+	  </persName>
+	</person>
+
+```
