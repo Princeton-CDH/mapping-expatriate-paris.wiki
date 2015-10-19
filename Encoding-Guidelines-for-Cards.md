@@ -1,4 +1,5 @@
 Quick summary of steps
+
 1. Clean up the teiHeader
   1. Tag the person's name in the title:
 
