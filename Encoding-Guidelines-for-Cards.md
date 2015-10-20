@@ -1,4 +1,4 @@
-Quick summary of steps
+# Quick summary of steps
 
 1. Copy card from raw/ to transcriptions/
 2. Clean up the teiHeader
@@ -26,7 +26,18 @@ Quick summary of steps
     	</particDesc>
     </profileDesc>
   	```
-	3. Add card <div> structure
-	  1. Add <div type="card">
-	  1. Add <div type="recto"> and <div type="verso">
-		 Make sure you include the <pb> elements at the top of each surface div.
+3. Add card &lt;div&gt; structure
+  1. Add &lt;div type="card"&gt;
+  1. Add &lt;div type="recto"&gt; and &lt;div type="verso"&gt;. Make sure you include the &lt;pb&gt; elements at the top of each surface div.
+
+4. Tag dates, names, and book titles (see below).
+5. Verify in previewer.
+
+# Tagging Dates
+Here's stuff about tagging dates.
+
+# Tagging Names
+Here's stuff about tagging names.
+
+# Tagging Book Titles
+And here's stuff about tagging book titles.
