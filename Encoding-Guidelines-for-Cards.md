@@ -8,16 +8,19 @@
 <title>An Encoded Transcription of a Borrower's Card: <persName ref=#"REFE.ID">PERSON</persName></title>
   ```
 (To learn about refids, see [[Composing refids for people|Composing refids for people]])
-  1.Mark yourself as the encoder:
+
+  2. Mark yourself as the encoder:
   ``` xml
 <respStmt xml:id="cwulfman">
     <persName>Wulfman, Cliff</persName>
     <resp>encoder</resp>
 </respStmt>
   ```
-  2. Update the &lt;profileDesc&gt; to include the cardholder:
+  3. Update the &lt;profileDesc&gt; to include the cardholder:
   ``` xml
-<profileDesc>
+    ...
+   </msDesc>
+   <profileDesc>
       <textClass>          
         <classCode scheme="http://vocab.getty.edu/aat/">300026802</classCode> <!-- library cards -->
       </textClass>
@@ -26,15 +29,32 @@
     	</particDesc>
     </profileDesc>
   	```
-3. Add card &lt;div&gt; structure
+  4. Insert the &lt;xi:include&gt; element after the &lt;msDesc&gt; element so Oxygen knows about the xml:ids of people in the personography file:
+  ```xml
+<xi:include href="../../personography.xml" xpointer="people" parse="xml">
+          <xi:fallback>
+            <listperson>
+              <head>People not available</head>
+              <person/>
+            </listperson>
+          </xi:fallback>
+        </xi:include>
+```
+
+1. Add card &lt;div&gt; structure
   1. Add &lt;div type="card"&gt;
-  1. Add &lt;div type="recto"&gt; and &lt;div type="verso"&gt;. Make sure you include the &lt;pb&gt; elements at the top of each surface div.
+  2. Add &lt;div type="recto"&gt; and &lt;div type="verso"&gt;. Make sure you include the &lt;pb&gt; elements at the top of each surface div.
 
 4. Tag dates, names, and book titles (see below).
 5. Verify in previewer.
 
 # Tagging Dates
-Here's stuff about tagging dates.
+Tag dates using the &lt;date&gt; element, and _always_ include the @when attribute. You should be able to infer year and month from context
+```xml
+  <date when="1939">1939</date>
+  <date when="1939-03">March 1939</date>
+  <date when="1939-03-15">15th of this month</date>
+```
 
 # Tagging Names
 Here's stuff about tagging names.
