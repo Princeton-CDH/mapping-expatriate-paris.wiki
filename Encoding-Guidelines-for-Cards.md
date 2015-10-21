@@ -49,7 +49,7 @@
 5. Verify in previewer.
 
 # Tagging Dates
-Tag dates using the &lt;date&gt; element, and _always_ include the @when attribute. You should be able to infer year and month from context
+Tag dates using the &lt;date&gt; element, and _always_ include the @when attribute. You should be able to infer year and month from context.
 ```xml
   <date when="1939">1939</date>
   <date when="1939-03">March 1939</date>
@@ -57,7 +57,16 @@ Tag dates using the &lt;date&gt; element, and _always_ include the @when attribu
 ```
 
 # Tagging Names
-Here's stuff about tagging names.
+Tag names using the &lt;persName&gt; element (note the camel-case in the name, which is important: __persname__ is not the same as __persName__).  When the person is recorded in personography.xml, include a reference to the person using the @ref attribute, giving that attribute the value of the person's @xml:id prefixed with a pound sign (#).
+  ```xml
+  <persName ref="#beac.sy">Sylvia Beach</persName>
+  <persName ref="#beac.sy" full="init">SB</persName>
+  ```
 
 # Tagging Book Titles
-And here's stuff about tagging book titles.
+Tag books and authors using the &lt;bibl&gt; tag. The author is not always present; sometimes there will be additional information about the book.
+  ```xml
+  <bibl><title>The Sound and the Fury</title></bibl>
+  <bibl><title>The Sound and the Fury</title> by <author>William Faulkner</author></bibl>
+  <bibl><title>The Sound and the Fury</title> by <author>William Faulkner</author> 1st ed.</bibl>
+  ```
