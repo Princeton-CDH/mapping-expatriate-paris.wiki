@@ -45,7 +45,7 @@
   1. Add &lt;div type="card"&gt;
   2. Add &lt;div type="recto"&gt; and &lt;div type="verso"&gt;. Make sure you include the &lt;pb&gt; elements at the top of each surface div.
 
-4. Tag dates, names, and book titles (see below).
+4. Tag dates, names, addresses, and book titles (see below).
 5. Verify in previewer.
 
 # Tagging Dates
