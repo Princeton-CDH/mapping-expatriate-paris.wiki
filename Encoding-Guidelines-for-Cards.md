@@ -11,7 +11,7 @@
 
   2. Mark yourself as the encoder:
   ``` xml
-<respStmt xml:id="cwulfman">
+<respStmt ana="#cwulfman">
     <persName>Wulfman, Cliff</persName>
     <resp>encoder</resp>
 </respStmt>
