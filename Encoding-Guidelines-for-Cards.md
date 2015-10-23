@@ -29,9 +29,8 @@
           </xi:fallback>
         </xi:include>
 ```
-3. Update the &lt;profileDesc&gt; to include the cardholder:
+  2. Update the &lt;profileDesc&gt; to include the cardholder:
   ``` xml
-    ...
    </fileDesc>
    <profileDesc>
       <textClass>          
