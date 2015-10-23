@@ -16,21 +16,10 @@
     <resp>encoder</resp>
 </respStmt>
   ```
-  3. Update the &lt;profileDesc&gt; to include the cardholder:
-  ``` xml
-    ...
-   </msDesc>
-   <profileDesc>
-      <textClass>          
-        <classCode scheme="http://vocab.getty.edu/aat/">300026802</classCode> <!-- library cards -->
-      </textClass>
-    	<particDesc>
-    		<person role="cardholder" ana="#alde.pa"><persName>Pauline Alderman</persName></person>
-    	</particDesc>
-    </profileDesc>
-  	```
-  4. Insert the &lt;xi:include&gt; element after the &lt;msDesc&gt; element so Oxygen knows about the xml:ids of people in the personography file:
+ 
+  2. Insert the &lt;xi:include&gt; element after the &lt;msDesc&gt; element so Oxygen knows about the xml:ids of people in the personography file:
   ```xml
+</msDesc>
 <xi:include href="../../personography.xml" xpointer="people" parse="xml">
           <xi:fallback>
             <listperson>
@@ -40,13 +29,25 @@
           </xi:fallback>
         </xi:include>
 ```
-
-1. Add card &lt;div&gt; structure
+3. Update the &lt;profileDesc&gt; to include the cardholder:
+  ``` xml
+    ...
+   </fileDesc>
+   <profileDesc>
+      <textClass>          
+        <classCode scheme="http://vocab.getty.edu/aat/">300026802</classCode> <!-- library cards -->
+      </textClass>
+    	<particDesc>
+    		<person role="cardholder" ana="#alde.pa"><persName>Pauline Alderman</persName></person>
+    	</particDesc>
+    </profileDesc>
+  	```
+4. Add card &lt;div&gt; structure
   1. Add &lt;div type="card"&gt;
   2. Add &lt;div type="recto"&gt; and &lt;div type="verso"&gt;. Make sure you include the &lt;pb&gt; elements at the top of each surface div.
 
-4. Tag dates, names, addresses, and book titles (see below).
-5. Verify in previewer.
+5. Tag dates, names, addresses, and book titles (see below).
+6. Verify in previewer.
 
 # Tagging Dates
 Tag dates using the &lt;date&gt; element, and _always_ include the @when attribute. You should be able to infer year and month from context.
