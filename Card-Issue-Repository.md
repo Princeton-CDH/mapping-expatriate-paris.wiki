@@ -4,6 +4,8 @@ _Monique de Vigan card_:
 
 s2:  Mme de Vigan
 
+s2:  Xavier de Vigan
+
 **Card categorization issues**
 
 _Monique de Vigan card_:
