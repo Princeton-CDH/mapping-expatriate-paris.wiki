@@ -10,6 +10,10 @@ _Desclos_:
 
 s6 M. Desclos
 
+_Devies_:
+
+listed as Lucien Devies :: header indicates, however, that this is Mme. Lucien Devies's card
+
 
 
 **Card categorization issues**
@@ -31,4 +35,4 @@ _Dennis_:
 Mary Cable (ALP) (s5 - s8)  // Mrs. Frederic (s1-s4)
 
 _Desclos_:
-s6 appears to be M. Desclos' (father (?) of Mme. Desclos) card
+s6 appears to be M. Desclos's (father (?) of Mme. Desclos) card
