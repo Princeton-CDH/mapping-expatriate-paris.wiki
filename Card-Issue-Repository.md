@@ -6,13 +6,9 @@ s2:  Mme de Vigan
 
 s2:  Xavier de Vigan
 
-_Desclos_:
+_Desclos_: s6 M. Desclos
 
-s6 M. Desclos
-
-_Devies_:
-
-listed as Lucien Devies :: header indicates, however, that this is Mme. Lucien Devies's card
+_Devies_: listed as Lucien Devies :: header indicates, however, that this is Mme. Lucien Devies's card
 
 
 
