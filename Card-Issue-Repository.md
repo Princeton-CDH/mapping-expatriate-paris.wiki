@@ -20,6 +20,9 @@ s10 (verso of s9) is a card for Mr. Charles Rogers
 
 s3 should be s4 and vice versa:  recto and verso are mixed up  
 
+_Bernheim_:
+Mademoiselle Antoinette (in addition to Françoise) also present: s4
+We also have an "Aline Prot" in s17, s21-22: F. Bernheim's neighbor (81 and 83 Rue de Lille)
 
 _Denis_:
 Madame Maurice (s1 - s4) // Pierre (s5- s6) // carte postale (unclear to whom it belongs :: s7-s8)
