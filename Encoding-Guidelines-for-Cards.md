@@ -20,7 +20,7 @@
   2. Insert the &lt;xi:include&gt; element after the &lt;msDesc&gt; element so Oxygen knows about the xml:ids of people in the personography file:
   ```xml
 </msDesc>
-<xi:include href="../../personography.xml" xpointer="people" parse="xml">
+<xi:include href="../../personography.xml" xpointer="expats" parse="xml">
           <xi:fallback>
             <listperson>
               <head>People not available</head>
