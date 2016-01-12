@@ -1,5 +1,7 @@
 # Quick summary of steps
 
+**Always do a sync before you start working**
+
 1. Copy card from raw/ to transcriptions/
 2. Clean up the teiHeader
   1. Tag the person's name in the title:
