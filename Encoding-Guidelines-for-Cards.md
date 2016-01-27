@@ -50,6 +50,21 @@
 5. Tag dates, names, addresses, and book titles (see below).
 6. Verify in previewer.
 
+# Addressing Questions from the Initial Transcriptions (<unclear/>)
+  1. Add a new <change> element under the <revisionDesc>, above the previous <change> notation (most recent on top)
+  2. Identify yourself and the date of your revision
+``` xml
+  <revisionDesc>
+    <change who="#cwulfman" when="2016-01-27">
+      <ab>
+        Noting the change you made... i..e. Three <unclear/> __==> Three Marriages__
+      </ab>
+    </change>
+    <change (previous encoder's or transcriber's comments there...)...
+    ...
+  </revisionDesc>
+```
+
 # Tagging Dates
 Tag dates using the &lt;date&gt; element, and _always_ include the @when attribute. You should be able to infer year and month from context.
 ```xml
