@@ -57,7 +57,7 @@
   <revisionDesc>
     <change who="#cwulfman" when="2016-01-27">
       <ab>
-        Noting the change you made... i..e. Three <unclear/> __==> Three Marriages__
+        Noting the change you made... i..e. Three <unclear/> ==> Three Marriages
       </ab>
     </change>
     <change (previous encoder's or transcriber's comments there...)... </change>
