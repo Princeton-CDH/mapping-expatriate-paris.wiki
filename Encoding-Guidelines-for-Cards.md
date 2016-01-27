@@ -51,7 +51,7 @@
 6. Verify in previewer.
 
 # Addressing the "unclear" from Transcriptions
-  1. Add a new <change> element under the <revisionDesc>, above the previous <change> notation (most recent on top)
+  1. Add a new &lt;change&gt; element under the <revisionDesc>, above the previous &lt;change&gt; notation (most recent on top)
   2. Identify yourself and the date of your revision
 ``` xml
   <revisionDesc>
