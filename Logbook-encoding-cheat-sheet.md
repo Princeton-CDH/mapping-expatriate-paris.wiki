@@ -1,7 +1,3 @@
-;; This buffer is for notes you don't want to save, and for Lisp evaluation.
-;; If you want to create a file, visit that file with C-x C-f,
-;; then enter the text in that file's own buffer.
-
 Most entries are ```subscriptions``` or ```renewals```.
 For example, you might see "D 50 S. Miss Stockton 1m 1v  25" (Subscription Miss Stockton, 1 month 1 volume, paid 25, Deposit 50)
 Which you would encode like this:
