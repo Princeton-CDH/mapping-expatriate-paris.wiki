@@ -1,1 +1,86 @@
-Lorem ipsum.
+#+TITLE: Guidelines-for-Encoding-Logbooks
+* Overview
+  Each logbook is captured in a TEI file named
+  #+BEGIN_QUOTE
+  logbook-YYYY.xml
+  #+END_QUOTE
+  Where YYYY is the year associated with the logbook (assigned by the
+  editors, usually from the cover of the original).
+
+  The structure of each logbook has been generated with a script.  The
+  structure is a hierarchy of <div> elements representing a
+  conventional calendar:
+
+  #+BEGIN_SRC xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <div type="year">
+      <head><date>YYYY</date></head>
+
+      <div type="month" n="N">
+        <head><date>Month</date></head>
+
+        <div type ='day'>
+  	<head><date when-iso="YYYY-MM-DD">YYYY-MM-DD</date></head>
+
+        </div>
+        <!-- One div for each day in the month  -->
+      </div>
+      <!-- One div for each month in the year -->
+    </div>
+  #+END_SRC
+
+  Subscriptions are recorded as =events=, in an encompassing
+  =listEvent= for each day (when subcription activity is recorded for
+  that day).
+
+  #+BEGIN_SRC xml
+    <listEvent>
+     <event type="TYPE">
+      <p>Subscription TYPE <persName ref="#REF">NAME</persName>
+       <measure type="duration" unit="UNIT" quantity="Q">as it appears</measure>
+       <measure type="frequency" unit="volume" quantity="Q">as it appears</measure>
+       <measure type="price" unit="franc" quantity="Q">as it appears</measure>
+      </p>
+     </event>
+    </listEvent>
+  #+END_SRC
+
+  Where the event type is one of:
+  - subscription
+  - reimbursement
+  - renewal
+  - supplement
+  - overdue
+
+  See the next section for guidelines on determining the value of the
+  @ref attribute on the persName element.
+
+* Assigning reference id to <persName>s
+  Most, if not all, of the logbooks have been encoded using a simple
+  algorithm for determining a value for the @ref attribute: use the
+  person's last name.  This procedure facilitated the rapid encoding
+  of the logbooks in a first pass, but a second pass is needed to
+  assign unique identifiers to individual subscribers.
+
+  Before we can extend the subscriber personography or use the
+  logbooks to analyze subscription activity, we must resolve each
+  reference by either linking it to a person already recorded in the
+  personography, or by generating a new <person> and referring to it.
+
+  Use the following procedure to supplement and refine the @ref
+  attributes on persNames.
+
+  You will be editing the personography.xml file and, in turn, each
+  logbook file.
+
+  Starting with the 1919 logbook and working forward chronologically,
+
+  For each name in a logbook,
+  
+  - If it is a person already in the personography, change the id to the id of that person.
+  - If not,
+    - create a new person in the personography
+    - assign that person an id
+    - assign the id as a ref to the entry in the logbook
+
+  (Edge case to work out: what if a person’s identity is ambiguous?)
