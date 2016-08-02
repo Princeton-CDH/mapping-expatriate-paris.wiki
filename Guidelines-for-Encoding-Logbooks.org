@@ -1,4 +1,4 @@
-#+TITLE: Guidelines-for-Encoding-Logbooks
+#+TITLE: Guidelines for Encoding Logbooks
 * Overview
   Each logbook is captured in a TEI file named
   #+BEGIN_QUOTE
