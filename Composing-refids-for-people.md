@@ -8,6 +8,14 @@ where _aaaa_ is the first four letters of the person's last name and _bb_ is the
 ```
 alde.pa
 ```
+
+If there is no known first name, use the last name and a sequence number; For example, for Mrs. and Mr. Smith:
+
+```
+smith1
+smith2
+```
+
 To use a refid in a TEI element, use it as the value of the _ref_ attribute, preceded by a pound sign (#), as in:
 ```xml
 This is <persName ref="#alde.pa">Pauline Alderman</persName>'s card.
