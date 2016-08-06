@@ -1,0 +1,74 @@
+#+TITLE: Guidelines for Reconciling Person Identifiers
+* Overview
+  In the first pass of logbook encoding, the encoders tagged all
+  =persNames= and assigned them temporary =ref= attributes e.g.
+
+#+BEGIN_SRC xml
+<persName ref="#woods">Miss Woods</persName>
+#+END_SRC
+
+In the next pass, these must be disambiguated and associated with
+=person= elements in the personography.
+
+* Procedure
+  Oxygen makes this task much easier, because it supports xpath
+  queries and because it supports query/replace across multiple files.
+** Set up an Oxygen project
+   Create an oxygen project rooted at the top of your local git repository
+** Open personography.xml
+   You will be looking for matches in this file and adding new
+   =person= elements when no match is found.
+** Open a log file
+   Start at the beginning and work chronologically forward.
+** Get list of persNames in the log book
+   Now you will begin to use Oxygen's XML tools. Use the outline tool
+   to get a list of =persName= elements.
+** Check each persName against the personography
+   Run an XPath against the personography file to see if there is
+   already a person with that id registered in it. For example, if the
+   persName is <persName ref="#schw.lu">, run this XPath query:
+   #+BEGIN_EXAMPLE
+   //person[@xml:id = 'schw.lu']
+   #+END_EXAMPLE
+
+   If you find a hit, move on.  
+
+   If not, you're going to add a new =person= to the personography
+   file. Near the bottom of the personography file, there is a
+   =listPerson= with the xml:id "in-logbooks": this is a sort of
+   working list of names in the logbooks that have not already been
+   registered in the personography. Enter a new =person= element,
+   following the pattern you see; e.g.,
+
+   #+BEGIN_EXAMPLE xml
+   <person xml:id="flot.ma">
+     <persName>
+       <forename>Marcelle</forename>
+       <surname>Flot</surname>
+     </persName>
+   </person>
+   #+END_EXAMPLE
+
+   Save the personography file.
+
+*** Update the logbooks with the new person id
+    Now use Oxygen's query/replace feature to look for all the
+    persNames with the old, preliminary ref attribute and replace it
+    with the new one.  Don't forget to include the '#' at the
+    beginning of the ref. E.g.,
+
+    #+BEGIN_EXAMPLE
+    Query-replace <persName ref="worthing">
+
+    with <persName ref="#worthing1">
+    #+END_EXAMPLE
+
+    Notice that you'll usually be changing more than one log file;
+    gradually the logbooks will get more complete as th refs in each
+    are changed to ids registered in the personography.
+
+*** Use xquery to help isolate unregistered people
+    There is a small XQuery in thea utils folder called
+    =unregistered_persNames.xquery=, and you can run it against the
+    log file you're working on to list the unregistered names.  Run it
+    from time to time as you work on each log file.
