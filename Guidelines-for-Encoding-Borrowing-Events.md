@@ -1,18 +1,22 @@
-General
+# General
+
+## Using Git and GitHub
 
 
-
-Tasks
-
+## Using Card Images
 
 
-Remove enclosing <ab> tags
+# Tasks
 
-On many cards, the encoders have wrapped the contents of card surfaces (<div type="recto|verso">) in an <ab> element, to capture stray text during the first-pass encoding so that the file would validate. Now that we are encoding borrowing events with <ab ana="#borrowingEvent"> elements, these enclosing <ab> elements must be removed, because <ab> elements do not nest.
+## Remove enclosing `<ab>` tags
 
-When you remove the enclosing <ab> tags, Oxygen will likely complain, because bare text has now been exposed in places it is not allowed. Now is the time to encode those lightly: almost always in a <note> element.
+On many cards, the encoders have wrapped the contents of card surfaces (`<div type="recto|verso">`) in an `<ab>` element, to capture stray text during the first-pass encoding so that the file would validate. Now that we are encoding borrowing events with `<ab ana="#borrowingEvent">` elements, these enclosing `<ab>` elements must be removed, because `<ab>` elements do not nest in the standard TEI schema.
+
+When you remove the enclosing `<ab>` tags, Oxygen will likely complain, because bare text has now been exposed in places it is not allowed. Now is the time to encode those lightly: almost always in a `<note>` element.
 
 
-Encode Borrowing Events
+## Encode Borrowing Events
 
-In most cases, the components of each borrowing event (the <date ana="#checkedOut">, <bibl ana="#borrowedItem">, and <date ana="#returned"> elements) have already been tagged. Check carefully to make sure they have been tagged correctly; sometimes <date> elements will have been incorrectly identified.
+In most cases, the components of each borrowing event (the `<date ana="#checkedOut">`, `<bibl ana="#borrowedItem">`, and `<date ana="#returned">` elements) have already been tagged. Check carefully to make sure they have been tagged correctly; sometimes `<date>` elements will have been incorrectly identified.
+
+Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute with the value `#borrowingEvent` to the opening tag. This process can be facilitated with _code templates_ (TK)
