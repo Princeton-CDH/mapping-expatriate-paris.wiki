@@ -1,10 +1,12 @@
 # General
 
 ## Using Git and GitHub
+This year, we will be elaborating our use of git and GitHub to manage our work. We will be creating a _branch_ for each borrower's card and using [pull requests](https://help.github.com/articles/about-pull-requests/) to manage review and incorporation of edits.
 
+I will create a branch for each card; I will also create a ticket in the GitHub issue tracker for each card.
 
 ## Using Card Images
-
+TK
 
 # Tasks
 
