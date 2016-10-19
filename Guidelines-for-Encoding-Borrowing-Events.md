@@ -5,11 +5,11 @@ This year, we will be elaborating our use of git and GitHub to manage our work. 
 
 I will create a branch for each card; I will also create a ticket in the GitHub issue tracker for each card.
 
-Check out your branch
-Update from master
+1. Check out your branch
+1. Update from master
+1. Commit as usual while you are working
 
-Commit as usual while you are working.
-When you are ready to 
+When you are finished with the card, you will create a pull request (I will go over this with the encoders in class today)
 
 ## Using Card Images
 You can access the set of card images in the Library's image browser from campus or via VPN at this URL:
