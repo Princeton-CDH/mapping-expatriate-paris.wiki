@@ -5,6 +5,12 @@ This year, we will be elaborating our use of git and GitHub to manage our work. 
 
 I will create a branch for each card; I will also create a ticket in the GitHub issue tracker for each card.
 
+Check out your branch
+Update from master
+
+Commit as usual while you are working.
+When you are ready to 
+
 ## Using Card Images
 You can access the set of card images in the Library's image browser from campus or via VPN at this URL:
 
@@ -28,4 +34,7 @@ Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute wit
 
 ## Encode bare notes
 
-Interspersed with the borrowing events are often notes of various sorts: some of them are subscription events (we may tag them later); some are prose notes; some are columns of figures.  Tag all of these as `<note>`s.
+Interspersed with the borrowing events are often notes of various sorts: some of them are subscription events (we may tag them later); some are prose notes; some are columns of figures.  Tag all of these as `<note>` elements.
+
+# Proofing with XSLT Stylesheets
+
