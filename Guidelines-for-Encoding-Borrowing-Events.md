@@ -6,7 +6,10 @@ This year, we will be elaborating our use of git and GitHub to manage our work. 
 I will create a branch for each card; I will also create a ticket in the GitHub issue tracker for each card.
 
 ## Using Card Images
-TK
+You can access the set of card images in the Library's image browser from campus or via VPN at this URL:
+
+[http://diglib.princeton.edu/tools/ib/pudl0123/825298](http://diglib.princeton.edu/tools/ib/pudl0123/825298)
+
 
 # Tasks
 
@@ -21,4 +24,8 @@ When you remove the enclosing `<ab>` tags, Oxygen will likely complain, because 
 
 In most cases, the components of each borrowing event (the `<date ana="#checkedOut">`, `<bibl ana="#borrowedItem">`, and `<date ana="#returned">` elements) have already been tagged. Check carefully to make sure they have been tagged correctly; sometimes `<date>` elements will have been incorrectly identified.
 
-Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute with the value `#borrowingEvent` to the opening tag. This process can be facilitated with _code templates_ (TK)
+Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute with the value `#borrowingEvent` to the opening tag. This process can be facilitated with _code templates_.
+
+## Encode bare notes
+
+Interspersed with the borrowing events are often notes of various sorts: some of them are subscription events (we may tag them later); some are prose notes; some are columns of figures.  Tag all of these as `<note>`s.
