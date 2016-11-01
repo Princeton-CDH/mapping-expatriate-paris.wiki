@@ -1,0 +1,1 @@
+GitHub has sparse [documentation](https://help.github.com/desktop/guides/contributing/) about GitHub Desktop.
