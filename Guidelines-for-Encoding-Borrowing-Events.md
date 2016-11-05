@@ -36,5 +36,20 @@ Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute wit
 
 Interspersed with the borrowing events are often notes of various sorts: some of them are subscription events (we may tag them later); some are prose notes; some are columns of figures.  Tag all of these as `<note>` elements.
 
+## Encoding deletions
+
+
+On many of the cards there is a long angled cross-out across the entire face of the card; I suspect she crossed them out when they were “retired”. Those we can ignore, I think.
+
+Dates and titles that have clearly been crossed out because of a scribal error (someone wrote down the wrong date, crossed it out, and then wrote in the correct one) or editorial change (someone came to the counter with one book and then changed her mind) should be captured in a `<del>` element:
+
+`<note><del>blah blah blah</del> refund 7F</note>`
+
+or
+
+`<bibl><title><del>Moby Dick</del></title></bibl>`
+
 # Proofing with XSLT Stylesheets
+Be sure to run the proofing stylesheet before submitting a pull request.
+
 
