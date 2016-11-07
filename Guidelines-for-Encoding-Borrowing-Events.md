@@ -11,6 +11,8 @@ I will create a branch for each card; I will also create a ticket in the GitHub 
 
 When you are finished with the card, you will create a pull request (I will go over this with the encoders in class today)
 
+**Please** do not check in files that are not valid. The little square in the upper-righthand corner of the Oxygen editor should be green. If it is red, something is wrong with your file and you need to fix it before you commit.
+
 ## Using Card Images
 You can access the set of card images in the Library's image browser from campus or via VPN at this URL:
 
