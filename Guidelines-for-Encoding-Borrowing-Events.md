@@ -59,3 +59,5 @@ Be sure to run the proofing stylesheet before submitting a pull request.
 
 # Things to watch out for
  Make sure `returned` dates are properly identified; the auto-tagger sometimes codes them mistakenly as `checkedOut`.
+
+Remove stray `@ana` attributes for items that do not belong in borrowing events (e.g., they are in notes; they are events that were canceled; etc.)
