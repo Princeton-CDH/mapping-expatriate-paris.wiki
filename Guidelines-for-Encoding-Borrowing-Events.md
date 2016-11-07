@@ -34,12 +34,15 @@ In most cases, the components of each borrowing event (the `<date ana="#checkedO
 
 Enclose the appropriate elements with `<ab>` tags and add an `ana` attribute with the value `#borrowingEvent` to the opening tag. This process can be facilitated with _code templates_.
 
+## Title @corresp values
+
+Check these carefully. 
+
 ## Encode bare notes
 
 Interspersed with the borrowing events are often notes of various sorts: some of them are subscription events (we may tag them later); some are prose notes; some are columns of figures.  Tag all of these as `<note>` elements.
 
 ## Encoding deletions
-
 
 On many of the cards there is a long angled cross-out across the entire face of the card; I suspect she crossed them out when they were “retired”. Those we can ignore, I think.
 
@@ -56,5 +59,3 @@ Be sure to run the proofing stylesheet before submitting a pull request.
 
 # Things to watch out for
  Make sure `returned` dates are properly identified; the auto-tagger sometimes codes them mistakenly as `checkedOut`.
-
-
