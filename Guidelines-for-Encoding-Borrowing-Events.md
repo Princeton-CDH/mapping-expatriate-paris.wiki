@@ -52,4 +52,7 @@ or
 # Proofing with XSLT Stylesheets
 Be sure to run the proofing stylesheet before submitting a pull request.
 
+# Things to watch out for
+ Make sure `returned` dates are properly identified; the auto-tagger sometimes codes them mistakenly as `checkedOut`.
+
 
