@@ -1,4 +1,6 @@
-In addition to running the proofing XSLT to check your work, you should now also run your card through the new schematron validation script in mapping-expatriate-paris/schemas/.  Here's what you need to do.
+In addition to running the proofing XSLT to check your work, you should now also run your card through the new schematron validation script in mapping-expatriate-paris/schemas/.  There are two methods you can use.
+
+## Create a Validation Scenario
 
 In Oxygen, 
 
@@ -27,6 +29,19 @@ Now you're nearly done. Click on `OK` to close the "New scenario" window. Click 
 
 ***
 To use your new validation scenario to check your work, make sure you have your card's window selected and, instead of clicking on the wrench to "configure transformation scenario," click on the downward-pointing triangle to the right of the red checkmark and choose, again, "configure validation scenario." This time, though, you'll simply select the scenario you've created and click on the `Apply Associated` button.
+
+## Add a Processing Instruction to the TEI file
+Edit the top of the card file and add
+```
+<?xml-model href="../../../schemas/libcards.sch"?>
+```
+For example:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../../../schemas/libcards.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schemas/libcards.sch"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+```
 
 That's it! Now, if you've got more than one #checkedOut date in a borrowingEvent or stray @ana attributes in dates or bibls in notes, you'll get a red warning, just as you do when you accidentally make the file invalid.
 
