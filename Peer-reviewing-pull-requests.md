@@ -24,3 +24,6 @@ Push
 Then, if Github says it's okay, hit "Merge Pull Request"
 And delete the branch
 
+IF problem could not be resolved, but branch is merge-able, tag issue with appropriate tag (including "bug") and merge anyway.
+
+
