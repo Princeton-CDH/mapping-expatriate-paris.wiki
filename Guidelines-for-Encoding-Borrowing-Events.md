@@ -60,6 +60,7 @@ Be sure to run the proofing stylesheet before submitting a pull request.
 Edit the top of the card file and add
 
 <?xml-model href="../../../schemas/libcards.sch"?>
+
 For example:
 
 <?xml version="1.0" encoding="UTF-8"?>
