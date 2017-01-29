@@ -3,8 +3,6 @@
 ## Using Git and GitHub
 This year, we will be elaborating our use of git and GitHub to manage our work. We will be creating a _branch_ for each borrower's card and using [pull requests](https://help.github.com/articles/about-pull-requests/) to manage review and incorporation of edits.
 
-I will create a branch for each card; I will also create a ticket in the GitHub issue tracker for each card.
-
 1. Check out your branch
 1. Update from master
 1. Commit as usual while you are working
@@ -56,6 +54,21 @@ or
 
 # Proofing with XSLT Stylesheets
 Be sure to run the proofing stylesheet before submitting a pull request.
+
+# Add a Processing Instruction to the TEI file (schematron)
+
+Edit the top of the card file and add
+
+<?xml-model href="../../../schemas/libcards.sch"?>
+For example:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../../../schemas/libcards.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../../../schemas/libcards.sch"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+That's it! Now, if you've got more than one #checkedOut date in a borrowingEvent or stray @ana attributes in dates or bibls in notes, you'll get a red warning, just as you do when you accidentally make the file invalid.
+
+As before, do not submit a pull request until all the red warnings are gone.
 
 # Things to watch out for
  Make sure `returned` dates are properly identified; the auto-tagger sometimes codes them mistakenly as `checkedOut`.
