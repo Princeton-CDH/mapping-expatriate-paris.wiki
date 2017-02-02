@@ -5,3 +5,6 @@ If one was crossed out, remove the borrowedItem tag and enclose entire bible in 
 
 
 Correct single dates to date ranges when necessary
+
+BiblScope--should not be represented as a separate bibl, and certainly not as a separate borrowedItem
+Incorporate biblScope as a tag WITHIN the bibl the scope applies to
