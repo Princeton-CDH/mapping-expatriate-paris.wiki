@@ -1,5 +1,6 @@
 OUT OF ORDER CARDS
-1.  Create new branch for assigned card, by same method as with earlier encoding
+1.  Create new branch from "out-of-order-unknown-dates" for assigned card, by same method as with earlier encoding
+--call it "oo name" rather than just "name"
 2.  Open card images
 3.  Review description of out-of-order cards on issue--some are better than others.
 4.  Make an honest attempt at figuring out the actual order, using clues such as dates, handwriting, etc.
