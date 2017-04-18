@@ -13,3 +13,7 @@ UNKNOWN DATES THAT ARE HARD
 1.  Logbooks
 2.  Sunday rule
 3.  before/after
+4.  Book rule (when was it published?)
+
+
+Extra info--how many copies of books did she have?  Did she lend out multiple copies she didn't have--as an extra way to narrow down date ranges.
