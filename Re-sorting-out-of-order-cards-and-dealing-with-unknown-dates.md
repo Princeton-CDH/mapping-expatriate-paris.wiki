@@ -6,5 +6,10 @@ OUT OF ORDER CARDS
 5.  Record your order (even if you can only figure out portions) in two places:
 6.  Within the "revisionDesc" tag in the Oxygen document itself, recording yourself as the author of the change.  List the pages like this:  s1, s2, s3 etc.  For your own sanity, you can list them on individual lines, but the commas are important, as this makes it more easily machine-readable.
 7.  As a comment on the issue itself.
+8.  IF THE CARD ALSO HAS UNKNOWN DATES, tagged as such or if you discover them (by doing a quick perusal), and they are resolvable based on your re-ordering, update the dates and remove the tag!
+9.  If you cannot resolve the unknown dates based on re-ordering alone, leave the "unknown date" tag (or add it) and kick the can down the road.
 
-UNKNOWN DATES
+UNKNOWN DATES THAT ARE HARD
+1.  Logbooks
+2.  Sunday rule
+3.  before/after
