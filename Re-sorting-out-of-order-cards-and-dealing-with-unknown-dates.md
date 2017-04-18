@@ -23,6 +23,8 @@ OUT OF ORDER CARDS
 9.  If you cannot resolve the unknown dates based on re-ordering alone, leave the "unknown date" tag (or add it) and kick the can down the road.
 
 UNKNOWN DATES THAT ARE HARD
+FIRST--is it secretly an out-of-order card?  Then do above, and see if you can eliminate the unknown dates that way.
+Is it in order, but still has unknown dates?  Then:
 1.  Personography
 --- are they famous?  Do we know things about them?  
 2.  Logbooks
