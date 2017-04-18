@@ -21,6 +21,7 @@ OUT OF ORDER CARDS
 7.  As a comment on the issue itself.
 8.  IF THE CARD ALSO HAS UNKNOWN DATES, tagged as such or if you discover them (by doing a quick perusal), and they are resolvable based on your re-ordering, update the dates and remove the tag!
 9.  If you cannot resolve the unknown dates based on re-ordering alone, leave the "unknown date" tag (or add it) and kick the can down the road.
+10.  If there are other interesting/weird/unresolvable things, add a second comment and describe them.
 
 UNKNOWN DATES THAT ARE HARD
 FIRST--is it secretly an out-of-order card?  Then do above, and see if you can eliminate the unknown dates that way.
