@@ -31,7 +31,9 @@ Is it in order, but still has unknown dates?  Then:
 --- are they famous?  Do we know things about them?  
 2.  Logbooks
 ---search each logbook for your persID to find when they were a member.
+
 Easy way to search:  "Find/Replace in Files"
+
 Put your persID (or person's name) in "Text to Find"
 
 Don't replace with anything.
