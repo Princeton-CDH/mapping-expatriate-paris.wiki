@@ -43,6 +43,7 @@ Under "Scope," select "Specified path"
 Specify this path:  /Users/elspethgreen/Documents/mapping-expatriate-paris/transcriptions/logbooks  
 
 -------except without the "elspethgreen" of course.  Your machine will likely fill in the first part of the above--just make sure the last thing is "/logbooks."
+
 3.  Sunday rule
 ---was a transaction on a particular date?  Then it wasn't a Sunday!
 4.  Book rule (when was it published?)
