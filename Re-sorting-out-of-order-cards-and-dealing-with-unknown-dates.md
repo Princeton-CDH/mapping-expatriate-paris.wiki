@@ -31,11 +31,16 @@ Is it in order, but still has unknown dates?  Then:
 --- are they famous?  Do we know things about them?  
 2.  Logbooks
 ---search each logbook for your persID to find when they were a member.
+Easy way to search:  "Find/Replace in Files"
+Put your persID (or person's name) in "Text to Find"
+Don't replace with anything.
+Under "Scope," select "Specified path"
+Specify this path:  /Users/elspethgreen/Documents/mapping-expatriate-paris/transcriptions/logbooks 
+-------except without the "elspethgreen" of course.  Your machine will likely fill in the first part of the above--just make sure the last thing is "/logbooks."
 3.  Sunday rule
 ---was a transaction on a particular date?  Then it wasn't a Sunday!
 4.  Book rule (when was it published?)
 
 5.  Record your findings using before/after 
+---See Raphael card for good example.
 
-
-Extra info--how many copies of books did she have?  Did she lend out multiple copies she didn't have--as an extra way to narrow down date ranges.
